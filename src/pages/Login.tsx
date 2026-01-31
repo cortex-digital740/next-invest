@@ -59,6 +59,21 @@ const Login = () => {
             <p className="text-muted-foreground">Start your investment journey today</p>
           </div>
 
+          {/* Demo Credentials */}
+          <div className="bg-secondary/10 border border-secondary/20 rounded-lg p-4 mb-6">
+            <p className="text-xs text-muted-foreground mb-3 font-semibold">Demo Credentials (Admin)</p>
+            <div className="space-y-2">
+              <div className="flex items-center justify-between">
+                <span className="text-sm text-foreground">Email:</span>
+                <code className="text-xs bg-foreground/5 px-2 py-1 rounded font-mono text-foreground">{DEMO_CREDENTIALS.email}</code>
+              </div>
+              <div className="flex items-center justify-between">
+                <span className="text-sm text-foreground">Password:</span>
+                <code className="text-xs bg-foreground/5 px-2 py-1 rounded font-mono text-foreground">{DEMO_CREDENTIALS.password}</code>
+              </div>
+            </div>
+          </div>
+
           <div className="card-elevated p-8">
             <Tabs defaultValue="login">
               <TabsList className="grid w-full grid-cols-2 mb-8">
