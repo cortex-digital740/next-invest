@@ -1,7 +1,8 @@
 import { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Menu, X, ChevronDown, Search, User } from 'lucide-react';
+import { Menu, X, ChevronDown, Search, User, Moon, Sun } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { useTheme } from '@/contexts/ThemeContext';
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -25,12 +26,22 @@ const navItems = [
   },
   { name: 'Calculators', path: '/calculators' },
   { name: 'Insights', path: '/insights' },
+  {
+    name: 'Learn',
+    path: '/education',
+    children: [
+      { name: 'Investor Education', path: '/education' },
+      { name: 'FAQ', path: '/faq' },
+    ],
+  },
+  { name: 'Career', path: '/career' },
   { name: 'Contact', path: '/contact' },
 ];
 
 export const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
   const location = useLocation();
+  const { theme, toggleTheme } = useTheme();
 
   const isActive = (path: string) => location.pathname === path;
 
@@ -78,6 +89,15 @@ export const Navbar = () => {
           <div className="hidden lg:flex items-center gap-4">
             <Button variant="ghost" size="icon" className="text-muted-foreground hover:text-foreground">
               <Search className="h-5 w-5" />
+            </Button>
+            <Button
+              variant="ghost"
+              size="icon"
+              onClick={toggleTheme}
+              className="text-muted-foreground hover:text-foreground"
+              aria-label="Toggle theme"
+            >
+              {theme === 'light' ? <Moon className="h-5 w-5" /> : <Sun className="h-5 w-5" />}
             </Button>
             <Link to="/login">
               <Button variant="outline" className="gap-2">

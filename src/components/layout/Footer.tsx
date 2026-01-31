@@ -64,7 +64,7 @@ export const Footer = () => {
           <div className="lg:col-span-2">
             <img src={logo} alt="Next Invest" className="h-14 w-auto mb-6 brightness-0 invert" />
             <p className="text-navy-200 mb-6 leading-relaxed">
-              Building wealth through disciplined investing. Trusted by over 500,000 investors across India.
+              Building wealth through disciplined investing. Trusted by over 500,000 investors across the United States.
             </p>
             <div className="flex gap-4">
               <a href="#" className="p-2 rounded-full bg-navy-800 hover:bg-navy-700 transition-colors">
@@ -135,7 +135,7 @@ export const Footer = () => {
               </li>
               <li className="flex items-start gap-3">
                 <MapPin className="h-5 w-5 text-secondary mt-0.5" />
-                <span className="text-navy-200">Mumbai, Maharashtra, India</span>
+                <span className="text-navy-200">New York, NY, USA</span>
               </li>
             </ul>
           </div>
@@ -146,7 +146,7 @@ export const Footer = () => {
       <div className="border-t border-navy-700">
         <div className="container-width py-6">
           <div className="flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-navy-300">
-            <p>© 2024 Next Invest. All rights reserved. | SEBI Registration No: INZ000123456</p>
+            <p>© 2024 Next Invest. All rights reserved. | SEC Registration No: 123-45-6789</p>
             <div className="flex gap-6">
               {footerLinks.legal.map((link) => (
                 <Link key={link.name} to={link.path} className="hover:text-white transition-colors">
@@ -162,8 +162,8 @@ export const Footer = () => {
       <div className="bg-navy-800/50">
         <div className="container-width py-4">
           <p className="text-xs text-navy-400 text-center">
-            Mutual Fund investments are subject to market risks. Please read all scheme related documents carefully before investing. 
-            Past performance is not indicative of future returns.
+            Investment products are subject to market risks. Please read all product related documents carefully before investing.
+            Past performance is not indicative of future returns. This website is for informational purposes only.
           </p>
         </div>
       </div>
