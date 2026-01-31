@@ -135,7 +135,7 @@ export const Footer = () => {
               </li>
               <li className="flex items-start gap-3">
                 <MapPin className="h-5 w-5 text-secondary mt-0.5" />
-                <span className="text-navy-200">Mumbai, Maharashtra, India</span>
+                <span className="text-navy-200">New York, NY, USA</span>
               </li>
             </ul>
           </div>
