@@ -162,8 +162,8 @@ export const Footer = () => {
       <div className="bg-navy-800/50">
         <div className="container-width py-4">
           <p className="text-xs text-navy-400 text-center">
-            Mutual Fund investments are subject to market risks. Please read all scheme related documents carefully before investing. 
-            Past performance is not indicative of future returns.
+            Investment products are subject to market risks. Please read all product related documents carefully before investing.
+            Past performance is not indicative of future returns. This website is for informational purposes only.
           </p>
         </div>
       </div>
