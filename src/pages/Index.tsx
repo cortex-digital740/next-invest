@@ -116,10 +116,10 @@ const Index = () => {
                   </Button>
                 </Link>
                 <Link to="/calculators">
-                  <Button 
-                    size="lg" 
-                    variant="outline" 
-                    className="text-lg gap-2 border-white/30 text-white hover:bg-white/10 hover:text-white"
+                  <Button
+                    size="lg"
+                    variant="outline"
+                    className="text-lg gap-2 border-white/30 text-white bg-transparent hover:bg-white/10 hover:text-white"
                   >
                     <Play className="h-5 w-5" />
                     Calculate Returns
