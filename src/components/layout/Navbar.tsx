@@ -25,6 +25,15 @@ const navItems = [
   },
   { name: 'Calculators', path: '/calculators' },
   { name: 'Insights', path: '/insights' },
+  {
+    name: 'Learn',
+    path: '/education',
+    children: [
+      { name: 'Investor Education', path: '/education' },
+      { name: 'FAQ', path: '/faq' },
+    ],
+  },
+  { name: 'Career', path: '/career' },
   { name: 'Contact', path: '/contact' },
 ];
 
