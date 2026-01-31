@@ -9,6 +9,11 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { Link } from 'react-router-dom';
 import { useToast } from '@/hooks/use-toast';
 
+const DEMO_CREDENTIALS = {
+  email: 'admin@nextinvest.com',
+  password: 'demo123456',
+};
+
 const Login = () => {
   const { toast } = useToast();
   const [showPassword, setShowPassword] = useState(false);
