@@ -64,7 +64,7 @@ export const Footer = () => {
           <div className="lg:col-span-2">
             <img src={logo} alt="Next Invest" className="h-14 w-auto mb-6 brightness-0 invert" />
             <p className="text-navy-200 mb-6 leading-relaxed">
-              Building wealth through disciplined investing. Trusted by over 500,000 investors across India.
+              Building wealth through disciplined investing. Trusted by over 500,000 investors across the United States.
             </p>
             <div className="flex gap-4">
               <a href="#" className="p-2 rounded-full bg-navy-800 hover:bg-navy-700 transition-colors">
