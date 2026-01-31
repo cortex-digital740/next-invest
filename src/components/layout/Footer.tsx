@@ -146,7 +146,7 @@ export const Footer = () => {
       <div className="border-t border-navy-700">
         <div className="container-width py-6">
           <div className="flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-navy-300">
-            <p>© 2024 Next Invest. All rights reserved. | SEBI Registration No: INZ000123456</p>
+            <p>© 2024 Next Invest. All rights reserved. | SEC Registration No: 123-45-6789</p>
             <div className="flex gap-6">
               {footerLinks.legal.map((link) => (
                 <Link key={link.name} to={link.path} className="hover:text-white transition-colors">
