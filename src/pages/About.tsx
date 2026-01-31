@@ -71,7 +71,7 @@ const About = () => {
               Building Wealth,
               <span className="block text-green-400">Building Trust</span>
             </h1>
-            <p className="text-xl text-white leading-relaxed">
+            <p className="text-xl text-navy-900 leading-relaxed">
               For over 25 years, Next Invest has been helping millions of Indians achieve their
               financial dreams through disciplined and transparent investing.
             </p>
