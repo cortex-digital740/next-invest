@@ -253,14 +253,19 @@ const Contact = () => {
           </div>
         </section>
 
-        {/* Map Placeholder */}
+        {/* Google Map */}
         <section className="mt-16">
-          <div className="rounded-xl overflow-hidden h-96 bg-muted flex items-center justify-center">
-            <div className="text-center">
-              <MapPin className="h-12 w-12 text-muted-foreground mx-auto mb-4" />
-              <p className="text-muted-foreground">Interactive map would be displayed here</p>
-              <p className="text-sm text-muted-foreground">Integration with Google Maps or similar service</p>
-            </div>
+          <h2 className="text-3xl font-bold text-foreground mb-8 text-center">Find Us on Map</h2>
+          <div className="rounded-xl overflow-hidden h-96 bg-muted">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3770.7854175223265!2d72.82685!3d19.05649!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c87590b5b5b5%3A0x7b5e7e7e7e7e7e7e!2sBandra%20Kurla%20Complex%2C%20Mumbai!5e0!3m2!1sen!2sin!4v1234567890"
+              width="100%"
+              height="100%"
+              style={{ border: 0 }}
+              allowFullScreen
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+            ></iframe>
           </div>
         </section>
       </div>
