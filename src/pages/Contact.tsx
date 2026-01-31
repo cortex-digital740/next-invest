@@ -16,28 +16,28 @@ import { useToast } from '@/hooks/use-toast';
 
 const offices = [
   {
-    city: 'Mumbai (Head Office)',
-    address: 'Next Invest Tower, Bandra Kurla Complex, Mumbai - 400051',
-    phone: '+91 22 1234 5678',
-    email: 'mumbai@nextinvest.com',
+    city: 'New York (Head Office)',
+    address: 'Next Invest Tower, Financial District, New York, NY 10005',
+    phone: '+1 (212) 555-0100',
+    email: 'newyork@nextinvest.com',
   },
   {
-    city: 'Delhi',
-    address: '123 Financial District, Connaught Place, New Delhi - 110001',
-    phone: '+91 11 2345 6789',
-    email: 'delhi@nextinvest.com',
+    city: 'California',
+    address: '123 Tech Avenue, Silicon Valley, San Francisco, CA 94105',
+    phone: '+1 (415) 555-0101',
+    email: 'california@nextinvest.com',
   },
   {
-    city: 'Bangalore',
-    address: '456 Tech Park, Whitefield, Bangalore - 560066',
-    phone: '+91 80 3456 7890',
-    email: 'bangalore@nextinvest.com',
+    city: 'Texas',
+    address: '456 Business Park, Downtown, Houston, TX 77002',
+    phone: '+1 (713) 555-0102',
+    email: 'texas@nextinvest.com',
   },
   {
-    city: 'Chennai',
-    address: '789 Business Center, Anna Nagar, Chennai - 600040',
-    phone: '+91 44 4567 8901',
-    email: 'chennai@nextinvest.com',
+    city: 'Chicago',
+    address: '789 Commerce Center, Loop District, Chicago, IL 60601',
+    phone: '+1 (312) 555-0103',
+    email: 'chicago@nextinvest.com',
   },
 ];
 
